@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ob1",
+    "title": "Malaria cases rising",
+    "message": "Increase in malaria cases reported. Use nets and seek testing if fever persists.",
+    "alertAt": "2025-09-16T00:00:00.000Z",
+    "sent": true
+  }
+]

@@ -1,0 +1,9 @@
+{
+	"greet": "Hello! I am Swasthya Sathi. Ask about diseases, vaccines, or set reminders.",
+	"fallback": "Sorry, I didn't understand. Try: 'symptoms of malaria', 'vaccination schedule', 'set reminder'.",
+	"not_found": "Sorry, I couldn't find that information.",
+	"reminder_set": "Reminder set for 1 hour from now.",
+	"contact_asha": "If this is an emergency, please contact your local ASHA worker or dial 108."
+}
+
+

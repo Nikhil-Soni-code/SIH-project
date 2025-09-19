@@ -1,0 +1,28 @@
+{
+	"malaria": {
+		"symptoms": {
+			"en": "Fever, chills, sweating, headache, nausea.",
+			"hi": "बुखार, ठंड लगना, पसीना, सिरदर्द, मतली।",
+			"or": "ଜ୍ୱର, କାପୁନି, ଘାମ, ମୁଣ୍ଡବେଥା, ବନ୍ତି।"
+		},
+		"prevention": {
+			"en": "Use mosquito nets, repellents, remove stagnant water.",
+			"hi": "मच्छरदानी, रिपेलेंट का उपयोग करें, रुके पानी को हटाएँ।",
+			"or": "ମଶାଦାନି, ରିପେଲେଣ୍ଟ ବ୍ୟବହାର କରନ୍ତୁ, ଥିବା ପାଣି ହଟାନ୍ତୁ।"
+		}
+	},
+	"tb": {
+		"symptoms": {
+			"en": "Persistent cough, weight loss, fever, night sweats.",
+			"hi": "लगातार खाँसी, वजन घटना, बुखार, रात में पसीना।",
+			"or": "ଦୀର୍ଘସ୍ଥାୟୀ କାଶ, ଓଜନ କମିବା, ଜ୍ୱର, ରାତିରେ ଘାମ।"
+		},
+		"prevention": {
+			"en": "Early diagnosis, BCG vaccine, cover mouth while coughing.",
+			"hi": "जल्दी जांच, BCG टीका, खाँसी के समय मुँह ढकें।",
+			"or": "ଶୀଘ୍ର ଜାଞ୍ଚ, BCG ଟୀକା, କାଶିବାବେଳେ ମୁହଁ ଢାକନ୍ତୁ।"
+		}
+	}
+}
+
+

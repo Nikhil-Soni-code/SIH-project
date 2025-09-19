@@ -1,0 +1,49 @@
+{
+	"child_0_6_months": {
+		"en": "At birth: BCG, OPV-0, HepB-0. 6 weeks: DPT-1, OPV-1, HepB-1, Hib-1. 10 weeks: DPT-2, OPV-2, Hib-2. 14 weeks: DPT-3, OPV-3, Hib-3, IPV.",
+		"hi": "जन्म पर: BCG, OPV-0, हेपB-0. 6 सप्ताह: DPT-1, OPV-1, हेपB-1, Hib-1. 10 सप्ताह: DPT-2, OPV-2, Hib-2. 14 सप्ताह: DPT-3, OPV-3, Hib-3, IPV.",
+		"or": "ଜନ୍ମ: BCG, OPV-0, HepB-0। 6 ସପ୍ତାହ: DPT-1, OPV-1, HepB-1, Hib-1। 10 ସପ୍ତାହ: DPT-2, OPV-2, Hib-2। 14 ସପ୍ତାହ: DPT-3, OPV-3, Hib-3, IPV।"
+	},
+	"child_6_12_months": {
+		"en": "9-12 months: Measles/MMR-1, JE (in endemic areas), HepA-1 (optional).",
+		"hi": "9-12 माह: खसरा/MMR-1, JE (एंडेमिक क्षेत्र), हेपA-1 (वैकल्पिक)।",
+		"or": "9-12 ମାସ: ମିଜଲସ୍/MMR-1, JE (ଏଣ୍ଡେମିକ୍ ଅଞ୍ଚଳରେ), HepA-1 (ଇଚ୍ଛାଧୀନ) ।"
+	},
+	"child_1_5_years": {
+		"en": "16-24 months: DPT-Booster-1, OPV-Booster, MMR-2. 5 years: DPT-Booster-2, OPV-Booster.",
+		"hi": "16-24 माह: DPT-बूस्टर-1, OPV-बूस्टर, MMR-2. 5 वर्ष: DPT-बूस्टर-2, OPV-बूस्टर।",
+		"or": "16-24 ମାସ: DPT-ବୁଷ୍ଟର-1, OPV-ବୁଷ୍ଟର, MMR-2। 5 ବର୍ଷ: DPT-ବୁଷ୍ଟର-2, OPV-ବୁଷ୍ଟର।"
+	},
+	"adolescent": {
+		"en": "10-19 years: Tdap once if not received, HPV (female, 2 doses), catch-up MMR/Varicella as needed.",
+		"hi": "10-19 वर्ष: Tdap एक बार (यदि पहले नहीं), HPV (कन्या, 2 डोज), MMR/वेरिसेला कैच-अप आवश्यकता अनुसार।",
+		"or": "10-19 ବର୍ଷ: Tdap ଥରେ (ଯଦି ପୂର୍ବରୁ ନାହିଁ), HPV (ଜିଅ, 2 ଡୋଜ୍), ଆବଶ୍ୟକତାନୁସାରେ MMR/ଭାରିସେଲା କ୍ୟାଚ୍-ଅପ୍।"
+	},
+	"adult": {
+		"en": "Adults: Influenza annually, Tdap once then Td booster every 10 years, HepB series if not completed.",
+		"hi": "वयस्क: हर साल फ्लू, Tdap एक बार फिर हर 10 साल में Td बूस्टर, हेपB श्रृंखला यदि पूरी नहीं।",
+		"or": "ବୟସ୍କ: ପ୍ରତିବର୍ଷ ଫ୍ଲୁ, Tdap ଥରେ ଏବଂ ପ୍ରତି 10 ବର୍ଷରେ Td ବୁଷ୍ଟର, ଯଦି ଅପୁର୍ଣ୍ଣ ଥାଏ HepB ଶ୍ରେଣୀ।"
+	},
+	"elderly": {
+		"en": "60+ years: Influenza annually, Pneumococcal (PCV/PPV as per risk), Shingles (1 dose).",
+		"hi": "60+ वर्ष: हर साल फ्लू, निमोनिया टीका (जोखिम अनुसार PCV/PPV), शिंगल्स (1 डोज)।",
+		"or": "60+ ବର୍ଷ: ପ୍ରତିବର୍ଷ ଫ୍ଲୁ, ନିମୋନିଆ ଟୀକା (ଜୋଖିମ ଅନୁସାରେ PCV/PPV), ଶିଙ୍ଗଲ୍ସ (1 ଡୋଜ୍)।"
+	},
+	"pregnancy": {
+		"en": "Antenatal: Tdap (preferably in 3rd trimester), Influenza any trimester.",
+		"hi": "गर्भावस्था: Tdap (3rd तिमाही में बेहतर), फ्लू किसी भी तिमाही में।",
+		"or": "ଗର୍ଭାବସ୍ଥା: Tdap (ତୃତୀୟ ତ୍ରୟମାସିକରେ ଭଲ), ଫ୍ଲୁ କେତେବେଳେବି।"
+	},
+	"covid19": {
+		"en": "COVID-19: Primary series as per national guidelines; booster per eligibility.",
+		"hi": "COVID-19: राष्ट्रीय दिशानिर्देश अनुसार प्राथमिक श्रृंखला; पात्रता अनुसार बूस्टर।",
+		"or": "COVID-19: ଜାତୀୟ ନିର୍ଦ୍ଦେଶାବଳୀ ଅନୁସାରେ ପ୍ରାଥମିକ ଶ୍ରେଣୀ; ଯୋଗ୍ୟତା ଅନୁସାରେ ବୁଷ୍ଟର।"
+	},
+	"travel": {
+		"en": "Travel: Consider HepA, Typhoid, Yellow Fever (as required), Rabies pre-exposure for high risk.",
+		"hi": "यात्रा: हेपA, टाइफाइड, येलो फीवर (ज़रूरत अनुसार), उच्च जोखिम में रेबीज प्री-एक्सपोजर।",
+		"or": "ଭ୍ରମଣ: HepA, ଟାଇଫଏଡ୍, ଯେଲୋ ଫିଭର (ଆବଶ୍ୟକତାନୁସାରେ), ଉଚ୍ଚ ଜୋଖିମ ପାଇଁ ରେବିଜ୍ ପ୍ରି-ଏକ୍ସପୋଜର।"
+	}
+}
+
+
